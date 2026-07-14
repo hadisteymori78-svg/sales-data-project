@@ -1,0 +1,20 @@
+﻿order_ID,Date,Product,Category,Price,Quantity,City,Payment_Method ,Discount
+1,1/1/2025,Laptop,Electronics,"200,00,000",1,Tehran,Card,10
+2,2/1/2025,Mouse,Accessories,"2,000,000",2,Tehran,Cash,0
+3,3/1/2025,Keyboard,Accessories,"10,000,000",1,Shiraz,Card,10
+4,4/1/2025,Monitor,Electronics,"30,000,000",1,Tehran,Online,0
+5,5/1/2025,Mouse,Accessories,"2,800,000",1,Tabriz,Online,2
+6,6/1/2025,Laptop,Electronics,"140,000,000",2,Shiraz,Online,5
+7,7/1/2025,Headphone,Accessories,"12,000,000",3,Tabriz,Online,2
+8,8/1/2025,Monitor,Electronics,"27,000,000",1,Mashhad,Online,5
+9,9/1/2025,Laptop,Electronics,"187,000,000",2,Isfahan,Online,10
+10,10/1/2025,Mouse,Accessories,"4,500,000",1,Tehran,Card,10
+11,11/2/2025,Headphone,Accessories,"6,750,000",1,Mahshad,Online,5
+12,12/3/2025,Monitor,Electronics,"23,000,000",4,Shiraz,Online,0
+13,13/4/2025,Laptop,Electronics,"79,000,000",1,Qazvin,Online,15
+14,14/5/2025,Keyboard,Accessories,"13,000,000",5,Ahvaz,Online,0
+15,15/6/2025,Mouse,Accessories,"2,000,000",12,Shiraz,Online,20
+16,16/6/2026,Monitor,Electronics,"31,000,000",1,Tehran,Online,10
+17,17/6/2027,Headphone,Accessories,"10,000,000",1,Tehran,Card,5
+18,18/6/2028,Laptop,Electronics,"158,000,000",1,Isfahan,Online,5
+19,19/6/2029,Keyboard,Accessories,"16,000,000",2,Tabriz,Online,0
